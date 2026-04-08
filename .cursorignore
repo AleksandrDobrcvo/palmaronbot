@@ -1,0 +1,108 @@
+# Главная проблема - огромные файлы
+# Временно исключаем из индексации для снижения нагрузки
+# bot.py  # Временно включен для анализа P2P проблемы
+database.py
+
+# Виртуальные окружения
+venv/
+env/
+ENV/
+.venv
+__pycache__/
+
+# Базы данных (кроме основной)
+tg_backup.db
+webapp/**/*.db
+*.sqbpro
+
+# Архивы
+*.zip
+*.tar
+*.gz
+
+# Backup файлы
+*.backup
+*.backup_*
+bot.py.backup*
+
+# Документация (уже удалена, но на всякий случай)
+*.md
+!requirements.txt
+
+# Webapp - много лишних файлов
+webapp/*.bat
+webapp/cloudflared.exe
+webapp/pythonanywhere_upload/
+webapp/__pycache__/
+webapp/*.txt
+webapp/static/
+webapp/templates/
+webapp/*.py
+!webapp/app.py
+
+# Миграции и fix скрипты (уже применены)
+migrate*.py
+migrate*.sql
+*_migration.py
+fix_*.py
+find_*.py
+check_*.py
+create_*.py
+add_*.py
+force_*.py
+recreate_*.py
+export_*.py
+import_*.py
+set_*.py
+sync_*.py
+final_fix.py
+
+# Тесты
+test_*.py
+*_test.py
+tests/
+
+# Дубликаты и временные файлы
+bot1.py
+main.py
+app.py
+quick_start.py
+safe_run_bot.py
+run_bot.bat
+__dummy__
+
+# Логи и данные
+*.log
+*.csv
+tx_backup.csv
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Assets (может быть большим)
+assets/
+
+# Другие большие папки
+tg_clicker_bot/
+
+# Большие Python файлы (можно редактировать, но не индексируются)
+subscription_system.py
+giveaway_monitoring.py
+channel_monitoring_system.py
+chat_monitoring_system.py
+enhanced_channel_management.py
+auto_harvest_system.py
+
+# Webapp статика (HTML/CSS/JS - много файлов)
+webapp/static/
+webapp/templates/
